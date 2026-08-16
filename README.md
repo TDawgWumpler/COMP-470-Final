@@ -83,6 +83,17 @@ git clone <YOUR-GITHUB-REPOSITORY-URL>
 cd movie-recommendation-assistant
 ```
 
+
+#### 2. Upload the `docs` folder
+
+Your local project has:
+
+```text
+docs/
+├── architecture.md
+├── evaluation.md
+└── responsible_ai.md
+
 ## Conversation Memory
 
 The assistant stores recent user and assistant messages in Streamlit session
